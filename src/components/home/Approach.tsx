@@ -47,15 +47,18 @@ export default function Approach() {
         });
       });
 
-      // drawn one after the other, a pen lifting between circles
-      const tl = gsap.timeline({ scrollTrigger: { trigger: el, start: "top 72%", once: true } });
+      // Each principle draws quickly as it scrolls into view. On a wide screen the four sit in one row and
+      // enter together, so they follow one another 0.3 s apart; stacked on a phone, each starts on its own.
+      const items = q("li");
+      const cols = window.matchMedia("(min-width: 1024px)").matches ? PILLARS.length : 1;
       PILLARS.forEach((_, i) => {
-        const t = i * 1.25;
-        tl.to(mains[i], { strokeDashoffset: 0, duration: 1.1, ease: "power2.inOut" }, t);
-        tl.to(iconParts(i), { strokeDashoffset: 0, duration: 0.8, ease: "power1.inOut", stagger: 0.07, clearProps: "strokeDasharray,strokeDashoffset" }, t + 0.55);
-        tl.to(texts[i], { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, t + 0.6);
-        if (lineH[i]) tl.to(lineH[i], { scaleX: 1, duration: 0.7, ease: "none" }, t + 0.95);
-        if (lineV[i]) tl.to(lineV[i], { scaleY: 1, duration: 0.7, ease: "none" }, t + 0.95);
+        const t = (i % cols) * 0.3;
+        const tl = gsap.timeline({ scrollTrigger: { trigger: items[i], start: "top 90%", once: true } });
+        tl.to(mains[i], { strokeDashoffset: 0, duration: 0.6, ease: "power2.inOut" }, t);
+        tl.to(iconParts(i), { strokeDashoffset: 0, duration: 0.45, ease: "power1.inOut", stagger: 0.03, clearProps: "strokeDasharray,strokeDashoffset" }, t + 0.2);
+        tl.to(texts[i], { y: 0, opacity: 1, duration: 0.5, ease: "power3.out" }, t + 0.15);
+        if (lineH[i]) tl.to(lineH[i], { scaleX: 1, duration: 0.35, ease: "none" }, t + 0.3);
+        if (lineV[i]) tl.to(lineV[i], { scaleY: 1, duration: 0.35, ease: "none" }, t + 0.3);
       });
     });
     return () => mm.revert();

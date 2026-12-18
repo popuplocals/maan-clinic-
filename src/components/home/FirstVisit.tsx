@@ -41,12 +41,16 @@ export default function FirstVisit({
       gsap.set(lineH, { scaleX: 0, transformOrigin: "0% 50%" });
       gsap.set(lineV, { scaleY: 0, transformOrigin: "50% 0%" });
 
-      const STEP = 0.95;
-      const tl = gsap.timeline({ scrollTrigger: { trigger: el, start: "top 75%", once: true } });
+      // Each step appears quickly as it scrolls into view. In one row (from md) the steps follow one another
+      // 0.3 s apart; stacked on a phone, each starts on its own.
+      const STEP = 0.3;
+      const items = q("li");
+      const cols = window.matchMedia("(min-width: 768px)").matches ? dots.length : 1;
       dots.forEach((_, i) => {
-        const t = i * STEP;
-        tl.to(dots[i], { scale: 1, opacity: 1, duration: 0.55, ease: "power2.out" }, t);
-        tl.to(texts[i], { y: 0, opacity: 1, duration: 0.75, ease: "power3.out" }, t + 0.15);
+        const t = (i % cols) * STEP;
+        const tl = gsap.timeline({ scrollTrigger: { trigger: items[i], start: "top 90%", once: true } });
+        tl.to(dots[i], { scale: 1, opacity: 1, duration: 0.35, ease: "power2.out" }, t);
+        tl.to(texts[i], { y: 0, opacity: 1, duration: 0.45, ease: "power3.out" }, t + 0.08);
         tl.call(() => setActive(i), undefined, t + 0.2);
         if (lineH[i]) tl.to(lineH[i], { scaleX: 1, duration: STEP, ease: "none" }, t + 0.1);
         if (lineV[i]) tl.to(lineV[i], { scaleY: 1, duration: STEP, ease: "none" }, t + 0.1);
