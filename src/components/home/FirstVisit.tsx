@@ -14,12 +14,12 @@ export default function FirstVisit({
   steps = FIRST_VISIT,
   eyebrow = "Your first visit",
   title = "What actually happens in the room.",
-  hindi = "पहली मुलाक़ात में क्या होता है?",
+  tagline = "What happens at your first visit?",
 }: {
   steps?: { t: string; d: string }[];
   eyebrow?: string;
   title?: string;
-  hindi?: string;
+  tagline?: string;
 }) {
   const root = useRef<HTMLOListElement>(null);
   const [active, setActive] = useState(0);
@@ -57,7 +57,7 @@ export default function FirstVisit({
 
   return (
     <section className="container-x section-y">
-      <SectionHeading eyebrow={eyebrow} title={title} hindi={hindi} align="center" />
+      <SectionHeading eyebrow={eyebrow} title={title} tagline={tagline} align="center" />
 
       <ol ref={root} className="mx-auto mt-14 grid max-w-5xl gap-10 md:grid-cols-3 md:gap-x-8">
         {steps.map((s, i) => {

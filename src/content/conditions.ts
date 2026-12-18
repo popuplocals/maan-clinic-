@@ -17,14 +17,14 @@ export type Faq = { q: string; a: string };
 export type Condition = {
   slug: string;
   name: string;
-  hindi: string;
+  tagline: string;
   card: string;
   h1: string;
   metaTitle: string;
   metaDescription: string;
   intro: string;
-  /** Highlighted Hindi strip shown above the intro (de-addiction). */
-  hindiLead?: string;
+  /** Highlighted strip shown above the intro (de-addiction). */
+  leadLine?: string;
   /** Optional list shown before the signs (de-addiction: “What we treat”). */
   treats?: { title: string; items: string[] };
   signsTitle: string;
@@ -45,7 +45,7 @@ export const CONDITIONS: Condition[] = [
   {
     slug: "depression-treatment",
     name: "Depression",
-    hindi: "उदासी जो जाती नहीं",
+    tagline: "Sadness that does not lift",
     card: "Persistent sadness, low energy, and loss of interest in things you once enjoyed. Depression is a medical condition, not a weakness — and it is treatable.",
     h1: "Depression Treatment in Raebareli",
     metaTitle: "Depression Treatment in Raebareli | Mann Clinic — Dr. Mohit Jain",
@@ -86,7 +86,7 @@ export const CONDITIONS: Condition[] = [
   {
     slug: "anxiety-treatment",
     name: "Anxiety & Panic Attacks",
-    hindi: "बेचैनी और घबराहट",
+    tagline: "Restlessness and panic",
     card: "Constant worry, panic attacks, restlessness, a racing heart. Anxiety is more than “overthinking” — and it can be managed with proper treatment.",
     h1: "Anxiety & Panic Attack Treatment in Raebareli",
     metaTitle: "Anxiety & Panic Attack Treatment in Raebareli | Mann Clinic",
@@ -106,7 +106,7 @@ export const CONDITIONS: Condition[] = [
       "Repeated negative thoughts about the future",
     ],
     whenToConsult:
-      "A very common story: sudden palpitations, an emergency visit, an ECG — and all reports come back normal. If your reports are normal but the ghabrahat keeps returning, the cause may be anxiety. That is not “nothing” — it is a recognised, treatable condition.",
+      "A very common story: sudden palpitations, an emergency visit, an ECG — and all reports come back normal. If your reports are normal but the panic keeps returning, the cause may be anxiety. That is not “nothing” — it is a recognised, treatable condition.",
     treatment:
       "Treatment starts with a proper assessment to identify the type of anxiety. The plan may include breathing and behavioural techniques, structured therapy such as CBT, and medication when needed — always discussed with you first, with regular follow-ups.",
     faqs: [
@@ -125,7 +125,7 @@ export const CONDITIONS: Condition[] = [
   {
     slug: "ocd-treatment",
     name: "Obsessive-Compulsive Disorder (OCD)",
-    hindi: "बार-बार वही विचार",
+    tagline: "The same thoughts, again and again",
     card: "Unwanted, repetitive thoughts and rituals that take over your day. Structured, evidence-based treatment helps you take your time back.",
     h1: "OCD Treatment in Raebareli",
     metaTitle: "OCD Treatment in Raebareli | Mann Clinic — Dr. Mohit Jain",
@@ -163,7 +163,7 @@ export const CONDITIONS: Condition[] = [
   {
     slug: "bipolar-disorder-treatment",
     name: "Bipolar Disorder",
-    hindi: "कभी आसमान पर, कभी ज़मीन पर",
+    tagline: "Sometimes very high, sometimes very low",
     card: "Extreme swings between emotional highs and lows. With the right diagnosis and a consistent plan, stability is achievable.",
     h1: "Bipolar Disorder Treatment in Raebareli",
     metaTitle: "Bipolar Disorder Treatment in Raebareli | Mann Clinic",
@@ -201,7 +201,7 @@ export const CONDITIONS: Condition[] = [
   {
     slug: "schizophrenia-treatment",
     name: "Psychotic Disorders & Schizophrenia",
-    hindi: "सिज़ोफ्रेनिया और साइकोसिस",
+    tagline: "When reality feels different",
     card: "Early diagnosis and consistent treatment are linked to better long-term outcomes. Families receive clear guidance and support at every step.",
     h1: "Schizophrenia & Psychosis Treatment in Raebareli",
     metaTitle: "Schizophrenia Treatment in Raebareli | Mann Clinic",
@@ -240,7 +240,7 @@ export const CONDITIONS: Condition[] = [
   {
     slug: "sleep-disorders-treatment",
     name: "Sleep Disorders",
-    hindi: "नींद न आना",
+    tagline: "When sleep will not come",
     card: "Insomnia and disturbed sleep affect mood, memory and physical health. Treating sleep often improves much more than sleep.",
     h1: "Sleep Disorder & Insomnia Treatment in Raebareli",
     metaTitle: "Sleep Disorder & Insomnia Treatment in Raebareli | Mann Clinic",
@@ -279,13 +279,13 @@ export const CONDITIONS: Condition[] = [
   {
     slug: "de-addiction-treatment",
     name: "De-Addiction",
-    hindi: "नशा मुक्ति",
+    tagline: "Freedom from addiction",
     card: "Alcohol, tobacco and substance dependence are medical conditions, not character flaws. Recovery here is structured, supervised and completely confidential.",
     h1: "De-Addiction Treatment in Raebareli",
     metaTitle: "De-Addiction Treatment in Raebareli | Mann Clinic — Dr. Mohit Jain",
     metaDescription:
       "Alcohol, tobacco, ganja, smack — addiction is a brain condition, and it is treatable. Completely confidential de-addiction treatment in Raebareli. Dr. Mohit Jain, MD (KGMU).",
-    hindiLead: "नशा एक मानसिक बीमारी है — और इसका इलाज है।",
+    leadLine: "Addiction is a mental illness, and it can be treated.",
     intro:
       "Addiction is not weak willpower and not bad character. It is a medical condition of the brain — and like other medical conditions, it has structured, supervised treatment. At Mann Clinic, de-addiction treatment is completely confidential: it stays between you and your doctor.",
     treats: {
@@ -332,7 +332,7 @@ export const CONDITIONS: Condition[] = [
   {
     slug: "sexual-health",
     name: "Sexual Health",
-    hindi: "यौन स्वास्थ्य",
+    tagline: "Private, judgement-free care",
     card: "Evidence-based, private care for the concerns most people hesitate to talk about. No judgement — only answers and treatment.",
     h1: "Confidential Sexual Health Treatment in Raebareli",
     metaTitle: "Confidential Sexual Health Treatment in Raebareli | Mann Clinic",
@@ -366,7 +366,7 @@ export const CONDITIONS: Condition[] = [
   {
     slug: "child-adolescent-mental-health",
     name: "Child & Adolescent Concerns",
-    hindi: "बच्चों और किशोरों का मन",
+    tagline: "The minds of children and teens",
     card: "Anger, falling grades, school refusal, screen overuse. Children show stress through behaviour — early, family-centred guidance helps.",
     h1: "Child & Adolescent Mental Health Care in Raebareli",
     metaTitle: "Child & Adolescent Mental Health — Psychiatrist in Raebareli | Mann Clinic",
@@ -411,12 +411,12 @@ export const CONDITIONS: Condition[] = [
   {
     slug: "memory-headache-seizure-treatment",
     name: "Memory, Headache & Seizures",
-    hindi: "याददाश्त, सिरदर्द और मिर्गी",
-    card: "Forgetfulness in the elderly, recurring headaches, seizure disorders (mirgi) — assessed and managed with neuro-psychiatric care.",
+    tagline: "Memory, headaches and seizures",
+    card: "Forgetfulness in the elderly, recurring headaches, seizure disorders (epilepsy) — assessed and managed with neuro-psychiatric care.",
     h1: "Memory, Headache & Seizure Care in Raebareli",
     metaTitle: "Memory, Headache & Seizure Treatment in Raebareli | Mann Clinic",
     metaDescription:
-      "Memory problems in the elderly, chronic headaches, seizure disorders (mirgi) — neuro-psychiatric care by Dr. Mohit Jain, MD (Neuro-Psychiatry), KGMU Lucknow.",
+      "Memory problems in the elderly, chronic headaches, seizure disorders (epilepsy) — neuro-psychiatric care by Dr. Mohit Jain, MD (Neuro-Psychiatry), KGMU Lucknow.",
     intro:
       "The brain and the mind are not separate departments. Memory loss, chronic headaches and seizures sit at the meeting point of neurology and psychiatry — the area Dr. Jain's MD in Neuro-Psychiatry covers. These concerns are assessed medically, with investigations and neurological evaluation where needed.",
     signsTitle: "What we see",
@@ -424,7 +424,7 @@ export const CONDITIONS: Condition[] = [
       "Forgetfulness in the elderly that is affecting daily tasks",
       "Memory complaints at any age — sometimes low mood presents as memory loss, and that is treatable",
       "Chronic or frequent headaches, especially those linked to stress, poor sleep or painkiller overuse",
-      "Seizure disorders (mirgi) — diagnosis, medication and long-term management",
+      "Seizure disorders (epilepsy) — diagnosis, medication and long-term management",
       "Behavioural changes that accompany memory or seizure problems",
     ],
     whenToConsult:
@@ -437,7 +437,7 @@ export const CONDITIONS: Condition[] = [
         a: "Some slowing is normal. Forgetting that disrupts daily life — repeating questions, losing the way, mismanaging money — is not “just age” and deserves evaluation.",
       },
       {
-        q: "Is mirgi treatable?",
+        q: "Is epilepsy treatable?",
         a: "Yes. With regular medication and follow-up, most people with seizure disorders lead normal daily lives. Stopping medicines suddenly is the most common reason seizures return.",
       },
     ],

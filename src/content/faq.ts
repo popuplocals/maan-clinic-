@@ -16,7 +16,7 @@ export const FAQS: SiteFaq[] = [
     a: "No. Most patients come for stress, sleep problems, low mood or anxiety. Consulting a psychiatrist for the mind is exactly like consulting a cardiologist for the heart.",
   },
   {
-    q: "Are psychiatric medicines addictive? Will they become a “nasha”?",
+    q: "Are psychiatric medicines addictive? Will I get hooked on them?",
     a: "No. Medicines prescribed and monitored by a psychiatrist are treatment, not addiction. A few medicines are reduced gradually when stopping — which is exactly why they are taken under a doctor's supervision.",
   },
   {

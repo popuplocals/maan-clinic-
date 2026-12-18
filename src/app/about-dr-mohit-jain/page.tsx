@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   return (
     <>
-      <PageHero eyebrow="Consultant Psychiatrist" title={ABOUT.h1} hindi="मनोचिकित्सक · रायबरेली" intro={ABOUT.intro} crumbs={[{ name: "About Dr. Jain", path: "/about-dr-mohit-jain/" }]}>
+      <PageHero eyebrow="Consultant Psychiatrist" title={ABOUT.h1} tagline="Psychiatrist in Raebareli" intro={ABOUT.intro} crumbs={[{ name: "About Dr. Jain", path: "/about-dr-mohit-jain/" }]}>
         <DoctorPortrait className="mx-auto w-full max-w-xs lg:max-w-sm" />
       </PageHero>
 
@@ -36,7 +36,7 @@ export default function AboutPage() {
       <ClinicGallery />
 
       <section className="container-x section-y">
-        <SectionHeading eyebrow="Clinical interests" title={"The concerns Dr. Jain consults for."} hindi="हर उम्र के लिए" />
+        <SectionHeading eyebrow="Clinical interests" title={"The concerns Dr. Jain consults for."} tagline="For every age" />
         <Stagger className="mt-8 flex flex-wrap gap-2.5" gap={0.05}>
           {ABOUT.interests.map((it) => (
             <Item key={it.slug}>
@@ -68,7 +68,7 @@ export default function AboutPage() {
 
       <ReelsSection intro="Hear Dr. Jain explain common concerns in his own words — from the clinic's Instagram." />
 
-      <CtaBand headline={ABOUT.ctaLine} hindi={null} />
+      <CtaBand headline={ABOUT.ctaLine} tagline={null} />
     </>
   );
 }

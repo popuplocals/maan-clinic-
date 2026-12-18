@@ -8,7 +8,7 @@ import { breadcrumbLd } from "@/lib/seo";
 export default function PageHero({
   eyebrow,
   title,
-  hindi,
+  tagline,
   intro,
   crumbs,
   children,
@@ -20,7 +20,7 @@ export default function PageHero({
 }: {
   eyebrow?: string;
   title: string;
-  hindi?: string;
+  tagline?: string;
   intro?: string;
   crumbs: { name: string; path: string }[];
   /** Right-hand column (form, photo…). */
@@ -64,7 +64,7 @@ export default function PageHero({
             <div className={`w-fit max-w-full${pe}`}>
               {eyebrow && <span className="eyebrow">{eyebrow}</span>}
               <WordReveal as="h1" text={title} className="mt-4 block text-4xl font-extrabold leading-[1.08] text-navy-900 sm:text-5xl lg:text-6xl" />
-              {hindi && <WordReveal as="p" text={hindi} delay={0.3} className="hindi mt-3 block text-xl text-pink-600 sm:text-2xl" />}
+              {tagline && <WordReveal as="p" text={tagline} delay={0.3} className="mt-3 block text-xl text-pink-600 sm:text-2xl" />}
               {intro && (
                 <Reveal delay={0.4}>
                   <p className="mt-6 max-w-2xl text-base leading-relaxed text-muted sm:text-lg">{intro}</p>

@@ -4,14 +4,14 @@ import LineReveal from "@/components/motion/LineReveal";
 export default function SectionHeading({
   eyebrow,
   title,
-  hindi,
+  tagline,
   intro,
   align = "left",
   tone = "dark",
 }: {
   eyebrow?: string;
   title: string;
-  hindi?: string;
+  tagline?: string;
   intro?: string;
   align?: "left" | "center";
   tone?: "dark" | "light";
@@ -25,9 +25,9 @@ export default function SectionHeading({
         </Reveal>
       )}
       <LineReveal className={`mt-4 text-3xl font-extrabold leading-[1.1] sm:text-4xl lg:text-5xl ${tone === "dark" ? "text-navy-900" : "text-white"}`}>{title}</LineReveal>
-      {hindi && (
+      {tagline && (
         <Reveal delay={0.2}>
-          <p className={`hindi mt-2 text-lg ${tone === "dark" ? "text-pink-600" : "text-pink-200"}`}>{hindi}</p>
+          <p className={`mt-2 text-lg ${tone === "dark" ? "text-pink-600" : "text-pink-200"}`}>{tagline}</p>
         </Reveal>
       )}
       {intro && (

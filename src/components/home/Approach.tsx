@@ -64,7 +64,7 @@ export default function Approach() {
   return (
     <section className="relative overflow-hidden bg-navy-900 text-white">
       <div className="container-x section-y">
-        <SectionHeading eyebrow="Our approach" title="Four things you can expect in every consultation." hindi="हर बात सुनी जाएगी — बिना जल्दबाज़ी, बिना फ़ैसले।" tone="light" align="center" />
+        <SectionHeading eyebrow="Our approach" title="Four things you can expect in every consultation." tagline="Every word is heard, without hurry and without judgement." tone="light" align="center" />
 
         <ol ref={root} className="mt-16 grid gap-10 lg:grid-cols-4 lg:gap-8">
           {PILLARS.map((p, i) => {

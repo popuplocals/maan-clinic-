@@ -37,7 +37,7 @@ export default async function ConditionPage({ params }: { params: Promise<{ slug
       <JsonLd data={conditionLd(c.name, `/${c.slug}/`, c.metaDescription)} />
       <JsonLd data={faqLd(c.faqs)} />
 
-      <PageHero eyebrow={c.name} title={c.h1} hindi={c.hindi} crumbs={[{ name: "Conditions", path: "/conditions/" }, { name: shortName(c), path: `/${c.slug}/` }]}>
+      <PageHero eyebrow={c.name} title={c.h1} tagline={c.tagline} crumbs={[{ name: "Conditions", path: "/conditions/" }, { name: shortName(c), path: `/${c.slug}/` }]}>
         <Reveal delay={0.3} className="relative">
           <div className="relative aspect-[4/3] overflow-hidden rounded-[2.5rem] border border-white/70 bg-white/60 shadow-[var(--shadow-soft)] backdrop-blur">
             <MindMotif motif={c.motif} />
@@ -52,9 +52,9 @@ export default async function ConditionPage({ params }: { params: Promise<{ slug
 
       <article className="container-x grid gap-12 pb-10 lg:grid-cols-12">
         <div className="space-y-14 lg:col-span-8">
-          {c.hindiLead && (
+          {c.leadLine && (
             <Reveal>
-              <p className="hindi rounded-3xl bg-gradient-to-r from-pink-600 to-pink-500 px-6 py-5 text-xl font-bold text-white shadow-[var(--shadow-pink)] sm:text-2xl">{c.hindiLead}</p>
+              <p className="rounded-3xl bg-gradient-to-r from-pink-600 to-pink-500 px-6 py-5 text-xl font-bold text-white shadow-[var(--shadow-pink)] sm:text-2xl">{c.leadLine}</p>
             </Reveal>
           )}
           <Reveal>
@@ -136,7 +136,7 @@ export default async function ConditionPage({ params }: { params: Promise<{ slug
         </aside>
       </article>
 
-      <CtaBand headline={CONDITION_CTA} hindi={null} />
+      <CtaBand headline={CONDITION_CTA} tagline={null} />
     </>
   );
 }

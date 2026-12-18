@@ -28,7 +28,7 @@ export default function ContactPage() {
       <PageHero
         eyebrow="Contact"
         title="Book an Appointment"
-        hindi="अपॉइंटमेंट चाहिए? बस एक मैसेज।"
+        tagline="Need an appointment? Just send a message."
         intro="Booking is simple, and everything that follows is confidential."
         crumbs={[{ name: "Contact", path: "/contact/" }]}
         compact
@@ -60,7 +60,7 @@ export default function ContactPage() {
         <BookingComposer />
       </PageHero>
 
-      <FirstVisit steps={HOW_TO_BOOK} eyebrow="How to book" title="Three steps. That's it." hindi="तीन आसान कदम" />
+      <FirstVisit steps={HOW_TO_BOOK} eyebrow="How to book" title="Three steps. That's it." tagline="Quick and simple" />
     </>
   );
 }

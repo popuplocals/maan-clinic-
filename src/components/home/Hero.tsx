@@ -4,7 +4,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { CalendarCheck, MessageCircle, ShieldCheck, GraduationCap, Landmark, BadgeCheck } from "lucide-react";
-import LangFlip from "@/components/motion/LangFlip";
+import HeroHeadline from "@/components/motion/HeroHeadline";
 import Magnetic from "@/components/motion/Magnetic";
 import TiltCard from "@/components/motion/TiltCard";
 import { CLINIC, whatsappLink } from "@/content/site";
@@ -44,9 +44,8 @@ export default function Hero() {
             <span className="size-1.5 shrink-0 rounded-full bg-pink-500" /> Psychiatry & Mental Wellness · Raebareli
           </motion.span>
 
-          <LangFlip
-            hindi="मन का इलाज भी इलाज है।"
-            english="Mental health is health."
+          <HeroHeadline
+            text="Mental health is health."
             className="mt-6 max-w-2xl text-[2.6rem] font-extrabold leading-[1.08] text-navy-900 sm:text-6xl lg:text-[4rem]"
           />
           {/* name block, like the reference's "Dr. Maya Patel, MD" row */}

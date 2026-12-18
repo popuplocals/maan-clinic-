@@ -25,7 +25,7 @@ export default function HomePage() {
         <SectionHeading
           eyebrow="Conditions we treat"
           title="Common. Medical. Treatable."
-          hindi="हर समस्या का नाम है — और इलाज भी।"
+          tagline="Every problem has a name, and a treatment."
           intro="Each of these is a recognised medical condition with established treatment."
           align="center"
         />

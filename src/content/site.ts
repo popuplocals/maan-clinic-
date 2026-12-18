@@ -17,7 +17,7 @@ const DEGREE_SHORT = "MD Neuro-Psychiatry";
 
 export const CLINIC = {
   name: "Mann Clinic",
-  brandMark: "मन",
+  brandMark: "M",
   tagline: "Mann Clinic — We Care About Your Feelings.",
   doctor: "Dr. Mohit Jain",
   doctorShort: "Dr. Jain",

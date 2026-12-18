@@ -19,7 +19,7 @@ export default function Journey() {
   return (
     <section>
       <div className="container-x pt-16">
-        <SectionHeading eyebrow="The journey" title="From KGMU to Raebareli — via the United States and Agra." hindi="शिक्षा, शोध और अनुभव" />
+        <SectionHeading eyebrow="The journey" title="From KGMU to Raebareli — via the United States and Agra." tagline="Education, research and experience" />
       </div>
 
       {/* desktop: sticky horizontal scrub */}

@@ -12,7 +12,7 @@ export default function OgImage() {
         <div style={{ position: "absolute", left: -120, top: -120, width: 520, height: 520, borderRadius: 999, background: "rgba(236,45,132,0.25)", filter: "blur(40px)" }} />
         <div style={{ display: "flex", flexDirection: "column", justifyContent: "center", padding: 80, gap: 18 }}>
           <div style={{ display: "flex", alignItems: "center", gap: 16 }}>
-            <div style={{ width: 64, height: 64, borderRadius: 20, background: "#ec2d84", color: "#fff", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 34, fontWeight: 700 }}>म</div>
+            <div style={{ width: 64, height: 64, borderRadius: 20, background: "#ec2d84", color: "#fff", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 34, fontWeight: 700 }}>M</div>
             <div style={{ fontSize: 34, fontWeight: 800, color: "#121738" }}>Mann Clinic</div>
           </div>
           <div style={{ fontSize: 68, fontWeight: 800, color: "#121738", lineHeight: 1.05, maxWidth: 900 }}>Mental health is health.</div>

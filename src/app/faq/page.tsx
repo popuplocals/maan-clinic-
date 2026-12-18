@@ -18,7 +18,7 @@ export default function FaqPage() {
   return (
     <>
       <JsonLd data={faqLd(PUBLIC_FAQS)} />
-      <PageHero eyebrow="FAQ" title="Frequently Asked Questions" hindi="जो सवाल सब पूछते हैं — सीधे जवाब" crumbs={[{ name: "FAQ", path: "/faq/" }]} compact />
+      <PageHero eyebrow="FAQ" title="Frequently Asked Questions" tagline="The questions everyone asks, with straight answers." crumbs={[{ name: "FAQ", path: "/faq/" }]} compact />
       <section className="container-x max-w-4xl pb-6">
         <Reveal>
           <Accordion items={PUBLIC_FAQS} />

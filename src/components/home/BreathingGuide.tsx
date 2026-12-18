@@ -14,9 +14,9 @@ import LineReveal from "@/components/motion/LineReveal";
  * General relaxation only — not presented as treatment.
  */
 const PHASES = [
-  { label: "Breathe In", hindi: "साँस अंदर", secs: 4 },
-  { label: "Hold", hindi: "रोकिए", secs: 4 },
-  { label: "Breathe Out", hindi: "साँस बाहर", secs: 6 },
+  { label: "Breathe In", tagline: "Slowly, through the nose", secs: 4 },
+  { label: "Hold", tagline: "Stay still", secs: 4 },
+  { label: "Breathe Out", tagline: "Slowly, through the mouth", secs: 6 },
 ] as const;
 const CYCLE = PHASES.reduce((n, p) => n + p.secs, 0); // 14 s
 const EASE = "cubic-bezier(0.45, 0, 0.55, 1)"; // slow in, slow out: no bounce, no snap
@@ -123,7 +123,7 @@ export default function BreathingGuide() {
         <Reveal>
           <span className="eyebrow">A moment for you</span>
           <LineReveal className="mt-4 text-3xl font-extrabold leading-[1.1] text-navy-900 sm:text-4xl lg:text-5xl">Before you read on, take one slow breath.</LineReveal>
-          <p className="hindi mt-2 text-lg text-pink-600">घबराहट में सबसे पहले साँस धीमी कीजिए।</p>
+          <p className="mt-2 text-lg text-pink-600">When panic rises, slow your breath first.</p>
           <p className="mt-5 max-w-lg text-muted sm:text-lg">
             Breathe in for four counts, hold for four, then breathe out slowly for six. Press Start and follow the circle at your own pace; pause whenever you like. It is a general relaxation exercise, not a treatment — if restlessness or panic keeps returning, a consultation is the right next step.
           </p>
@@ -153,13 +153,13 @@ export default function BreathingGuide() {
               {active ? (
                 <>
                   <p className="font-display text-3xl font-extrabold text-navy-900 sm:text-4xl">{status === "paused" ? "Paused" : ph.label}</p>
-                  <p className="hindi text-base text-pink-600">{status === "paused" ? ph.label : ph.hindi}</p>
+                  <p className="text-base text-pink-600">{status === "paused" ? ph.label : ph.tagline}</p>
                   <p className="mt-1 font-display text-lg font-bold tabular-nums text-navy-700">{left}</p>
                 </>
               ) : (
                 <>
                   <p className="font-display text-2xl font-extrabold text-navy-900">Ready when you are</p>
-                  <p className="hindi text-base text-pink-600">जब आप चाहें</p>
+                  <p className="text-base text-pink-600">Press Start below</p>
                 </>
               )}
             </div>

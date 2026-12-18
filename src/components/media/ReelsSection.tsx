@@ -57,8 +57,8 @@ export default function ReelsSection({ intro }: { intro?: string }) {
         <SectionHeading
           eyebrow="Watch"
           title="Straight talk, one minute at a time."
-          hindi="मन की बातें — रील्स में"
-          intro={intro ?? "Short videos from the clinic's Instagram — mental health explained simply, in Hindi."}
+          tagline="Mental health talk, in short reels."
+          intro={intro ?? "Short videos from the clinic's Instagram, explaining mental health simply. The videos are spoken in Hindi."}
         />
         <Reveal delay={0.2}>
           <a
@@ -114,7 +114,7 @@ export default function ReelsSection({ intro }: { intro?: string }) {
                 ) : (
                   <span className="font-display text-[15px] font-extrabold text-navy-900">{r.title}</span>
                 )}
-                {r.hindi && <span className="hindi block text-[13px] text-pink-600">{r.hindi}</span>}
+                {r.tagline && <span className="block text-[13px] text-pink-600">{r.tagline}</span>}
               </figcaption>
             </figure>
           </Item>

@@ -6,10 +6,10 @@ import { CLINIC, whatsappLink } from "@/content/site";
 
 export default function CtaBand({
   headline = "The first step is the hardest. It is also the most important.",
-  hindi = "पहला कदम आप उठाइए — बाकी हम संभाल लेंगे।",
+  tagline = "Take the first step. We will guide you from there.",
 }: {
   headline?: string;
-  hindi?: string | null;
+  tagline?: string | null;
 }) {
   return (
     <section className="container-x section-y !pb-8">
@@ -20,7 +20,7 @@ export default function CtaBand({
           <div aria-hidden className="blob -bottom-24 -right-16 size-[22rem] bg-navy-400/60 md:motion-safe:animate-[wash-b_14s_ease-in-out_infinite]" />
           <div className="relative">
             <h2 className="mx-auto max-w-3xl text-[1.7rem] font-extrabold leading-tight sm:text-5xl">{headline}</h2>
-            {hindi && <p className="hindi mt-4 text-lg text-pink-200 sm:text-2xl">{hindi}</p>}
+            {tagline && <p className="mt-4 text-lg text-pink-200 sm:text-2xl">{tagline}</p>}
             <div className="mt-8 flex flex-col items-stretch justify-center gap-3 sm:mt-9 sm:flex-row sm:items-center">
               <Magnetic className="block sm:inline-block">
                 <Link href="/contact/" className="btn-primary w-full sm:w-auto">

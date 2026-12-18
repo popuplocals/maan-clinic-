@@ -78,7 +78,7 @@ export default function Navbar() {
                                 <span className="mt-1.5 size-2 shrink-0 rounded-full bg-pink-300 transition-all group-hover:scale-150 group-hover:bg-pink-600" />
                                 <span>
                                   <span className="block text-sm font-bold text-navy-900">{shortName(c)}</span>
-                                  <span className="hindi block text-xs text-muted">{c.hindi}</span>
+                                  <span className="block text-xs text-muted">{c.tagline}</span>
                                 </span>
                               </Link>
                             </motion.div>

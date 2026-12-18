@@ -10,7 +10,7 @@ export default function HomeFaq() {
     <section className="container-x section-y">
       <div className="grid gap-10 lg:grid-cols-12">
         <div className="lg:col-span-5">
-          <SectionHeading eyebrow="Questions people ask" title="Before you book, you probably want to know…" hindi="जो सवाल सब पूछते हैं" />
+          <SectionHeading eyebrow="Questions people ask" title="Before you book, you probably want to know…" tagline="The questions everyone asks" />
           <Reveal delay={0.1}>
             <Link href="/faq/" className="btn-ghost mt-6 group">
               View all FAQs <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" />

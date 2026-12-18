@@ -14,7 +14,7 @@ const PHOTOS = [
 export default function ClinicGallery() {
   return (
     <section className="container-x section-y !pb-0">
-      <SectionHeading eyebrow="The clinic" title="Where you will be seen." hindi="मन क्लिनिक, गोरा बाज़ार" />
+      <SectionHeading eyebrow="The clinic" title="Where you will be seen." tagline="Mann Clinic, Gora Bazar" />
       <Stagger className="mt-8 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-5" gap={0.08}>
         {PHOTOS.map((p) => (
           <Item key={p.src} className={p.cell}>

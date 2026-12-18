@@ -56,7 +56,6 @@
 
   --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-outfit), var(--font-jakarta), sans-serif;
-  --font-hindi: var(--font-devanagari), var(--font-jakarta), sans-serif;
 
   --radius-2xl: 1.25rem;
   --radius-3xl: 1.75rem;
@@ -90,11 +89,6 @@ h1, h2, h3, h4 {
   font-family: var(--font-display);
   letter-spacing: -0.02em;
   text-wrap: balance;
-}
-
-.hindi {
-  font-family: var(--font-hindi);
-  letter-spacing: 0;
 }
 
 /* Lenis */

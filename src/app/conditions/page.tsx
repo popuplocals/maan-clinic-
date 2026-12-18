@@ -16,7 +16,7 @@ export default function ConditionsPage() {
       <PageHero
         eyebrow="Conditions"
         title="Conditions We Treat"
-        hindi="हर समस्या का नाम है — और इलाज भी।"
+        tagline="Every problem has a name, and a treatment."
         intro="Every condition below is medical, common, and treatable. If any of this feels familiar — to you or to someone in your family — a consultation is a sensible next step."
         crumbs={[{ name: "Conditions", path: "/conditions/" }]}
         compact

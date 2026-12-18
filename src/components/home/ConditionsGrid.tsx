@@ -24,7 +24,7 @@ export default function ConditionsGrid({ cta = "Learn more" }: { cta?: string })
                 <span className="text-xs font-bold tabular-nums text-pink-400">{String(i + 1).padStart(2, "0")}</span>
               </span>
               <span className="mt-6 block font-display text-xl font-extrabold leading-tight text-navy-900">{shortName(c)}</span>
-              <span className="hindi mt-1 block text-sm text-pink-600">{c.hindi}</span>
+              <span className="mt-1 block text-sm text-pink-600">{c.tagline}</span>
               <span className="mt-3 block flex-1 text-sm leading-relaxed text-muted">{c.card}</span>
               <span className="mt-5 inline-flex items-center gap-1 text-sm font-bold text-navy-900">
                 {cta}
